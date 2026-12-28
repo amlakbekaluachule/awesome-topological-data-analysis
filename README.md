@@ -20,6 +20,7 @@ A collection of awesome topological data analysis links, papers, frameworks, lib
 * [Javaplex](https://github.com/appliedtopology/javaplex) Persistent Homology and Topological Data Analysis Library
 * [TTK](https://github.com/topology-tool-kit/ttk) Topological Data Analysis and Visualization 
 * [PyTDA](https://github.com/stephenhky/PyTDA)
+* [HomologyLab](https://github.com/amlakbekaluachule/homologylab) Persistent homology library built from scratch in Python (NumPy only): simplicial complexes, Vietoris–Rips, alpha and cubical filtrations, Mapper, and exact bottleneck and Wasserstein distances between persistence diagrams.
 
 ## Books
 
